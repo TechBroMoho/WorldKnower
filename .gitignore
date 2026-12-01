@@ -31,3 +31,8 @@ __pycache__/
 temporary_test_data/
 worldknower_smoke_*/
 results/training_history*.csv
+
+# App build output
+app/frontend/node_modules/
+app/frontend/dist/
+.pytest_cache/
